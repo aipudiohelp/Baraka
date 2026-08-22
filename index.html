@@ -99,9 +99,9 @@ footer{padding:28px 0;border-top:1px solid rgba(255,255,255,.07);color:#8d9298;f
 <footer>© 2026 EHAB Digital Solutions — جميع الحقوق محفوظة.</footer>
 <a class="whatsapp" id="waFloat" href="#" aria-label="واتساب">◔</a><div class="toast" id="toast">تم تجهيز طلبك — جارٍ فتح واتساب</div>
 <script>
-const WHATSAPP_NUMBER="201000000000"; // غيّر الرقم إلى رقم واتساب النشاط بدون +
+const WHATSAPP_NUMBER="201005825888"; // غيّر الرقم إلى رقم واتساب النشاط بدون +
 const form=document.getElementById("orderForm"),toast=document.getElementById("toast");
-function openWhatsApp(message){const url="https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message);toast.classList.add("show");setTimeout(()=>window.open(url,"_blank"),250);setTimeout(()=>toast.classList.remove("show"),2200)}
+function openWhatsApp(message){const url="https://wa.me/"201005825888"?text="+encodeURIComponent(message);toast.classList.add("show");setTimeout(()=>window.open(url,"_blank"),250);setTimeout(()=>toast.classList.remove("show"),2200)}
 document.querySelectorAll(".order-btn").forEach(btn=>btn.addEventListener("click",()=>{document.getElementById("platform").value=btn.dataset.service;document.getElementById("order").scrollIntoView({behavior:"smooth"});setTimeout(()=>document.getElementById("service").focus(),450)}));
 form.addEventListener("submit",e=>{e.preventDefault();const name=document.getElementById("name").value.trim(),platform=document.getElementById("platform").value,service=document.getElementById("service").value,qty=document.getElementById("qty").value.trim()||"غير محددة",phone=document.getElementById("phone").value.trim();openWhatsApp(`مرحباً EHAB 👋\nأرغب في طلب خدمة جديدة:\n\nالاسم: ${name}\nالمنصة: ${platform}\nالخدمة: ${service}\nالكمية: ${qty}\nرقم واتساب: ${phone}\n\nأرجو التواصل معي لاستكمال الطلب.`)});
 document.getElementById("waFloat").addEventListener("click",e=>{e.preventDefault();openWhatsApp("مرحباً، أريد الاستفسار عن خدمات EHAB Digital Solutions.")});
