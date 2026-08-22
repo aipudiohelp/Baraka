@@ -99,7 +99,7 @@ footer{padding:28px 0;border-top:1px solid rgba(255,255,255,.07);color:#8d9298;f
 <footer>© 2026 EHAB Digital Solutions — جميع الحقوق محفوظة.</footer>
 <a class="whatsapp" id="waFloat" href="#" aria-label="واتساب">◔</a><div class="toast" id="toast">تم تجهيز طلبك — جارٍ فتح واتساب</div>
 <script>
-const WHATSAPP_NUMBER="201005825888"; // غيّر الرقم إلى رقم واتساب النشاط بدون +
+const WHATSAPP_NUMBER="201005825888"; 
 const form=document.getElementById("orderForm"),toast=document.getElementById("toast");
 function openWhatsApp(message){const url="https://wa.me/"201005825888"?text="+encodeURIComponent(message);toast.classList.add("show");setTimeout(()=>window.open(url,"_blank"),250);setTimeout(()=>toast.classList.remove("show"),2200)}
 document.querySelectorAll(".order-btn").forEach(btn=>btn.addEventListener("click",()=>{document.getElementById("platform").value=btn.dataset.service;document.getElementById("order").scrollIntoView({behavior:"smooth"});setTimeout(()=>document.getElementById("service").focus(),450)}));
